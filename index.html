@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- particle js cnd -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <!-- typed js cdn -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.10/typed.js"></script>
+
+    <!-- font awsome icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- nav bar -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="images/sakshilogo.jpg " alt="sakshilogo" height="150px" />
+      </div>
+      <div class="hamburger" id="hameburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- introduction section  -->
+    <section class="intro" id="intro">
+      <div id="particles-js"></div>
+      <div class="intro-content">
+        <div class="intro-image">
+          <img src="images/sakshiport.jpeg" alt="sakshi photo" />
+        </div>
+        <div class="intro-text">
+          <h1><span id="typed"></span></h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- about section -->
+    <section id="about" class="about-section">
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm Sakshi , a third-year Engineering student passionate about
+        Full-Stack Web Development. I enjoy building responsive and
+        user-friendly web applications using HTML, CSS, JavaScript, Node.js,
+        MySQL, and Python. I am currently preparing for campus placements while
+        continuously improving my programming, problem-solving, and development
+        skills. My goal is to start my career as a Software Engineer and
+        contribute to innovative, real-world projects.
+      </p>
+    </section>
+
+    <!-- experiance section -->
+    <section class="timeline-section" id="achievements">
+      <h2>Achievements</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>HackIndia 2026</h3>
+          <span>India's Biggest Web3 & AI Hackthon </span>
+          <p>
+            Participated in HackIndia 2026, collaborating with a team to develop
+            an innovative project within a limited time while enhancing
+            problem-solving and teamwork skills.
+          </p>
+        </div>
+        <div class="timeline-item">
+          <h3>Build Multiple Web Development Projects</h3>
+          <p>
+            Created responsive and interactive web applications using HTML, CSS,
+            JavaScript, Node.js, and MySQL.
+          </p>
+        </div>
+        <div class="timeline-item">
+          <h3>Won a Coding Competition</h3>
+          <p>
+            Secured a top position in a coding competition by demonstrating
+            strong problem-solving and programming skills.
+          </p>
+        </div>
+        <div class="timeline-item">
+          <h3>Participated in India's First National Conference</h3>
+          <span>year-2026</span>
+          <p>
+            Attended India's First National Conference, gaining insights from
+            experts and exploring the latest developments in the field.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- skill section -->
+    <section class="skills-section" id="skills">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JAVASCRIPT</li>
+        <li>React.js</li>
+        <li>SQL</li>
+        <li>Git</li>
+        <li>Github</li>
+        <li>Operating system</li>
+        <li>Python</li>
+        <li>C++</li>
+        <li>C</li>
+        <li>DSA Basics</li>
+      </ul>
+    </section>
+
+    <!-- eduction section -->
+    <section class="timeline-section" id="eduction">
+      <h2>Education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>High School (Class X) - CBSC</h3>
+          <span>Year : 2022</span>
+          <br />
+          <span>School : Modern Academy Nautanwa Maharajganj UP </span>
+          <br />
+          <span>Percentage : 84%</span>
+        </div>
+        <div class="timeline-item">
+          <h3>Intermediate (class XII) - CBSC</h3>
+          <span>Year : 2024</span>
+          <br />
+          <span>School : Modern Academy Nautanwa Maharajganj UP</span>
+          <br />
+          <span>Percentage : 73%</span>
+        </div>
+        <div class="timeline-item">
+          <h3>Bachelor of Technology (B.Tech)</h3>
+          <span>Year : 2024 - 2028</span>
+          <br />
+          <span>School : Buddha Institute of Technology , Gorakhpur</span>
+          <br />
+          <span>CGPA : 8</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- project section -->
+    <section class="project-section" id="projects">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>Madhav Minds</h3>
+        <p>
+          Madhav Minds is an AI-powered web application that integrates the
+          teachings of the Bhagavad Gita with conversational AI to provide
+          spiritual guidance, daily wisdom, and personalized life advice. It
+          offers an interactive and intuitive platform that makes ancient
+          knowledge accessible through modern technology.
+        </p>
+        <div class="project-buttons">
+          <a href="github project link" target="_blank" class="btn-live"
+            >Live</a
+          >
+          <a href="github link" target="_blank" class="btn-code">Code</a>
+        </div>
+      </div>
+      <div class="project">
+        <h3>Govarnment Scheme Finder</h3>
+        <p>
+          Government Scheme Finder is a responsive web application that helps
+          users easily search, filter, and explore government welfare schemes
+          based on categories, eligibility, and state, making government
+          services more accessible to citizens.
+        </p>
+        <div class="project-buttons">
+          <a href="github project link" target="_blank" class="btn-live"
+            >Live</a
+          >
+          <a href="github link" target="_blank" class="btn-code">Code</a>
+        </div>
+      </div>
+      <div class="project">
+        <h3>Personal Portfolio</h3>
+        <p>
+          My Personal Portfolio is a responsive website that acts as my digital
+          resume. It showcases my skills, projects, education, achievements, and
+          contact information in a professional way. I built it using HTML, CSS,
+          and JavaScript to demonstrate my frontend development skills.
+        </p>
+        <div class="project-buttons">
+          <a href="github project link" target="_blank" class="btn-live"
+            >Live</a
+          >
+          <a href="github link" target="_blank" class="btn-code">Code</a>
+        </div>
+      </div>
+      <div class="project">
+        <h3>Image Changer App</h3>
+        <p>
+          The Image Changer App is an interactive web application that changes
+          images and their titles based on user interaction. I developed it
+          using HTML, CSS, and JavaScript to learn DOM manipulation, event
+          handling, and dynamic content updates. It supports multiple images and
+          provides visual hover effects to improve the user experience.
+        </p>
+        <div class="project-buttons">
+          <a href="github project link" target="_blank" class="btn-live"
+            >Live</a
+          >
+          <a href="github link" target="_blank" class="btn-code">Code</a>
+        </div>
+      </div>
+      <div class="project">
+        <h3>Seva-Donation website</h3>
+        <p>
+          Seva is a full-stack donation website that connects donors with
+          verified NGOs. Users can register, donate essential items or money,
+          volunteer for social causes, and track their donation history through
+          a personal dashboard. I developed it using HTML, CSS, JavaScript,
+          Node.js, Express.js, and MySQL to gain hands-on experience in
+          full-stack web development, authentication, database management, and
+          CRUD operations.
+        </p>
+        <div class="project-buttons">
+          <a href="github project link" target="_blank" class="btn-live"
+            >Live</a
+          >
+          <a href="github link" target="_blank" class="btn-code">Code</a>
+        </div>
+      </div>
+      <div class="project">
+        <h3>InAmigos Foundation NGO website</h3>
+        <p>
+          he InAmigos Foundation NGO Website is a responsive frontend website
+          that showcases the foundation's mission, social initiatives, projects,
+          events, and impact. It allows visitors to learn about the NGO, explore
+          its programs, and find information on volunteering and donations. I
+          developed it using HTML and CSS to strengthen my frontend development
+          skills while creating a professional website for a social
+          organization.
+        </p>
+        <div class="project-buttons">
+          <a href="github project link" target="_blank" class="btn-live"
+            >Live</a
+          >
+          <a href="github link" target="_blank" class="btn-code">Code</a>
+        </div>
+      </div>
+
+      <div class="project">
+        <h3>Flashcard-quiz-App</h3>
+        <p>
+          A single-page web application built with React and Vite that allows a
+          user to study using flashcards. Each card shows a question on the
+          front and reveals the answer on the back via a flip animation. Users
+          can navigate between cards, and fully manage their deck by adding,
+          editing, and deleting cards
+        </p>
+        <div class="project-buttons">
+          <a href="github project link" target="_blank" class="btn-live"
+            >Live</a
+          >
+          <a href="github link" target="_blank" class="btn-code">Code</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact section -->
+    <section class="contact-section" id="contact">
+      <h2>Contact Me</h2>
+      <p class="contact-subtitle">
+        Have a Project in mind or want to say hello? Fill the form below!
+      </p>
+
+      <p></p>
+      <form>
+        <div class="input-group">
+          <input type="text" placeholder="Your Name" required />
+        </div>
+        <div class="input-group">
+          <input type="email" placeholder="Your Email" required />
+        </div>
+        <div class="input-group">
+          <textarea
+            type="text"
+            placeholder="Your Message"
+            rows="5"
+            required
+          ></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <!-- footer section -->
+    <footer>
+      <p>
+        &copy;2025 All Rights Reserved Design & Develop by
+        <span class="brand"> Sakshi Tripathi </span>
+      </p>
+      <div class="socials">
+        <a href="">
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="">
+          <i class="fab fa-x-twitter"></i>
+        </a>
+        <a href="">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
